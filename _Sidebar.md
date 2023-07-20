@@ -1,1 +1,23 @@
-Home
+# [👋 Home](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki)
+
+# 🚦 Ground Rule
+- [🌳 Branch Strategy]()
+- [🖥️  Coding Convention]()
+- [💌 Commit Convention]()
+
+
+# 👩🏻‍💻 Agile Process
+
+<details>
+<summary>🌤️ Daily Scrum</summary>
+<ul>
+<li><a href="">2023.07.21</li>
+</ul>
+</details>
+
+<details> 
+<summary>📝 Meeting Notes</summary>
+<ul>
+<li><a href="">23.07.12</a></li>
+</ul>
+</details>
