@@ -12,7 +12,7 @@
 |🎉 `:tada:`|init|가장 첫 커밋 / 브랜치 첫 커밋|[🎉 init]|
 |✨ `:sparkles:`|feat|새로운 기능, UI 등|[✨ feat]|
 |🍱 `:bento:`|assets| assets 파일 추가 및 수정|[🍱 assets]|
-|🐛 `:bug:`|fix or bug|버그 수정/리포트|[🐛 fix]|
+|🐛 `:bug:`|fix or bug|버그 수정/리포트|[🐛 bug]|
 |📝 `:memo:`|docs|문서화|[📝 docs]|
 |🎨 `:art:`|style|컴포넌트 스타일 및 테마 변경 등 수정 사항 + 마크업 변경| [🎨 style]|
 |⚡ `:zap:️`|code review|코드 리뷰 수용|[⚡ code review]|
