@@ -1,7 +1,7 @@
 # [👋 Home](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki)
 
 # 🚦 Ground Rule
-- [🌳 Branch Strategy](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki/Branch-Strategy)
+- [🌳 Branch Strategy](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki/Branch-Startegy)
 - [🖥️  Coding Convention](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki/Code-Convention)
 - [💌 Commit Convention]()
 
