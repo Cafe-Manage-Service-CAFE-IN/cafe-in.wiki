@@ -22,6 +22,7 @@
 |🔥 `:fire:`|remove or edit|파일 삭제 및 수정|[🔥 remove / edit]|
 |⚙️ `:gear:`|chore|화면 및 로직의 변화가 없는 작업(기능상 변화 X ex. 파일 구조나 위치 변경)|[⚙️ chore]|
 |🔧 `:wrench:`|setting|Eslint, dependency, config 파일 등의 수정 사항|[🔧 setting ]|
+|🔀 `:twisted_rightwards_arrows:` |merge| 브랜치 병합 |[🔀 merge]
 
 
 [🔥 remove / edit] -> [⚙️ chore]로 통일해서 사용해도 됨.
