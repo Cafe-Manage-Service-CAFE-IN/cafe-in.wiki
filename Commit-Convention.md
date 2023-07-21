@@ -6,7 +6,7 @@
 - 커밋 메세지 뒤에 이슈넘버를 붙여 추적하기 좋도록 하기
 - 자세한 사항은 깃 이슈에 작성하기
 
-## Commit Convention with Git-moi
+## Commit Convention with Git-moji
 |Emoji|Commit Type|Situation|sample|
 |---|---|---|---|
 |🎉 `:tada:`|init|가장 첫 커밋 / 브랜치 첫 커밋|[🎉 init]|
@@ -17,12 +17,12 @@
 |🎨 `:art:`|style|컴포넌트 스타일 및 테마 변경 등 수정 사항 + 마크업 변경| [🎨 style]|
 |⚡ `:zap:️`|code review|코드 리뷰 수용|[⚡ code review]|
 |🔨 `:hammer:`|refactor|구조 변경, 리팩토링|[🔨 refactor]|
-|✅ `:white_check_mark:`|test|테스트 코드 작성 및 수정|[✅ test]|
+|✅`:white_check_mark:`|test|테스트 코드 작성 및 수정|[✅ test]|
 |⏪ | revert | 이전 작업 취소|[⏪ revert]|
 |🔥 `:fire:`|remove or edit|파일 삭제 및 수정|[🔥 remove / edit]|
 |⚙️ `:gear:`|chore|화면 및 로직의 변화가 없는 작업(기능상 변화 X ex. 파일 구조나 위치 변경)|[⚙️ chore]|
 |🔧 `:wrench:`|setting|Eslint, dependency, config 파일 등의 수정 사항|[🔧 setting ]|
-|🔀 `:twisted_rightwards_arrows:` |merge| 브랜치 병합 |[🔀 merge]
+|🔀`:twisted_rightwards_arrows:` |merge| 브랜치 병합 |[🔀 merge]
 
 
 - [🔥 remove / edit] -> [⚙️ chore]로 통일해서 사용해도 됨.
