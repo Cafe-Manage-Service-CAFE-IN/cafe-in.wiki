@@ -25,7 +25,9 @@
 |🔀 `:twisted_rightwards_arrows:` |merge| 브랜치 병합 |[🔀 merge]
 
 
-[🔥 remove / edit] -> [⚙️ chore]로 통일해서 사용해도 됨.
+- [🔥 remove / edit] -> [⚙️ chore]로 통일해서 사용해도 됨.
+
+- [🔀 merge] -> 브랜치 병합 시 커밋 메세지 예시 "develop(public) <- develop(yujin)"
 
 <br>
 
