@@ -1,9 +1,9 @@
 # [👋 Home](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki)
 
 # 📢 About
-[📋 Product Backlog](https://github.com/orgs/Cafe-Manage-Service-CAFE-IN/projects/1/views/1)
+### [📋 Product Backlog](https://github.com/orgs/Cafe-Manage-Service-CAFE-IN/projects/1/views/1)
 
-[🖼 Figma](https://www.figma.com/file/nOaYQCWHk4QwtT78UCXp7E/%EC%B9%B4%ED%8E%98-%EC%9D%B8-%EB%94%94%EC%9E%90%EC%9D%B8?type=design&node-id=6%3A2&mode=design&t=RN0j05RUSOEc9Hn9-1)
+### [🖼 Figma](https://www.figma.com/file/nOaYQCWHk4QwtT78UCXp7E/%EC%B9%B4%ED%8E%98-%EC%9D%B8-%EB%94%94%EC%9E%90%EC%9D%B8?type=design&node-id=6%3A2&mode=design&t=RN0j05RUSOEc9Hn9-1)
 
 # 👩🏻‍💻 Project Progress
 <details> 
