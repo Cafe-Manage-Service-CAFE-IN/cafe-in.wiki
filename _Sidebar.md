@@ -1,10 +1,7 @@
 # [👋 Home](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki)
 
-# 🚦 Ground Rule
-- [🌳 Branch Strategy](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki/Branch-Startegy)
-- [🖥️  Coding Convention](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki/Code-Convention)
-- [💌 Commit Convention](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki/Commit-Convention)
-
+# 📢 About
+[📋 Product Backlog](https://github.com/orgs/Cafe-Manage-Service-CAFE-IN/projects/1/views/1)
 
 # 👩🏻‍💻 Project Progress
 <details> 
@@ -28,3 +25,9 @@
 <li><a href="">배포</a></li>
 </ul>
 </details>
+
+# 🚦 Ground Rule
+- [🌳 Branch Strategy](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki/Branch-Startegy)
+- [🖥️  Coding Convention](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki/Code-Convention)
+- [💌 Commit Convention](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki/Commit-Convention)
+
