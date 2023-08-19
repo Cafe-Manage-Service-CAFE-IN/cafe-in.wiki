@@ -3,9 +3,11 @@
 # 📢 About
 [📋 Product Backlog](https://github.com/orgs/Cafe-Manage-Service-CAFE-IN/projects/1/views/1)
 
+[🖼 Figma](https://www.figma.com/file/nOaYQCWHk4QwtT78UCXp7E/%EC%B9%B4%ED%8E%98-%EC%9D%B8-%EB%94%94%EC%9E%90%EC%9D%B8?type=design&node-id=6%3A2&mode=design&t=RN0j05RUSOEc9Hn9-1)
+
 # 👩🏻‍💻 Project Progress
 <details> 
-<summary>🖼 기획 및 디자인</summary>
+<summary>🍒 기획 및 디자인</summary>
 <ul>
 <li><a href="">사전 회의</a></li>
 <li><a href="">기획 회의 1</a></li>
