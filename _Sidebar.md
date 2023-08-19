@@ -6,16 +6,7 @@
 - [💌 Commit Convention](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki/Commit-Convention)
 
 
-# 👩🏻‍💻 Agile Process
-<!--
-<details>
-<summary>🌤️ Daily Scrum</summary>
-<ul>
-<li><a href="">2023.07.21</li>
-</ul>
-</details>
--->
-
+# 👩🏻‍💻 Project Progress
 <details> 
 <summary>📝 Meeting Notes</summary>
 <ul>
@@ -33,7 +24,7 @@
 <li><a href="">기능 구현 점검 3차</a></li>
 <li><a href="">기능 구현 점검 4차</a></li>
 <li><a href="">기능 구현 점검 5차</a></li>
-<li><a href=""></a></li>
-<li><a href=""></a></li>
+<li><a href="">최종 점검</a></li>
+<li><a href="">배포</a></li>
 </ul>
 </details>
