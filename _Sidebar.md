@@ -1,4 +1,4 @@
-# [👋 Home](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki)
+# [👋 Cafe-in](https://github.com/Cafe-Manage-service-CAFE-IN/cafe-in/wiki)
 
 # 📢 About
 ### [📋 Product Backlog](https://github.com/orgs/Cafe-Manage-Service-CAFE-IN/projects/1/views/1)
