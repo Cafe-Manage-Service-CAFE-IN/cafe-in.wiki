@@ -9,7 +9,7 @@
 <details> 
 <summary>🍒 기획 및 디자인</summary>
 <ul>
-<li><a href="">사전 회의</a></li>
+<li><a href="https://github.com/Cafe-Manage-Service-CAFE-IN/cafe-in/wiki/%EC%82%AC%EC%A0%84-%ED%9A%8C%EC%9D%98(23.07.11)">사전 회의 (23.07.11)</a></li>
 <li><a href="">기획 회의 1</a></li>
 <li><a href="">기획 회의 2</a></li>
 <li><a href="">디자인 회의</a></li>
