@@ -30,12 +30,3 @@
 - [🔀 merge] -> 브랜치 병합 시 커밋 메세지 예시 "develop(public) <- develop(yujin)"
 
 <br>
-
-### 아래 이미지 클릭하여 Gitmoji Extension 설치하러 가기
-
-<a href="https://marketplace.visualstudio.com/items?itemName=seatonjiang.gitmoji-vscode"> 
-<img width="500" alt="스크린샷 2023-03-10 오전 2 26 17" src="https://user-images.githubusercontent.com/33420714/224107031-392e0d9b-5929-4a8e-a082-2d353c1996b4.png">
-</a>
-
-<p> 해당 익스텐션을 설치하면 source control에서 쉽게 깃모지를 사용할 수 있습니다. </p>
-<img width="500" alt="스크린샷 2023-03-10 오전 2 29 06" src="https://user-images.githubusercontent.com/33420714/224107828-ca680e58-1f63-4562-9589-359cd1b2f629.png">
